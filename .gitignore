@@ -1,0 +1,22 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Project specific: Ignore your actual Roblox screenshots and logs
+assets/telemetry/*.png
+assets/telemetry/*.jpg
+assets/templates/*.png
+assets/templates/*.jpg
+*.log
+
+# EXCEPTION: Allow the placeholder files so GitHub still creates the folders
+!assets/telemetry/placeholder.txt
+!assets/templates/placeholder.txt
